@@ -1,0 +1,36 @@
+[project]
+name = "organizations-api"
+version = "1.0.0"
+description = ""
+authors = [
+    {name = "Rinat Kurbanov",email = "r.kurbanovit@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "uvicorn (>=0.35.0,<0.36.0)",
+    "fastapi (>=0.116.1,<0.117.0)",
+    "alembic (>=1.16.4,<2.0.0)",
+    "pydantic-settings (>=2.10.1,<3.0.0)",
+    "isort (>=6.0.1,<7.0.0)",
+    "asyncpg (>=0.30.0,<0.31.0)",
+    "pre-commit (>=4.2.0,<5.0.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.8.3"
+pre-commit = "^4.0.1"
+
+[tool.isort]
+multi_line_output = 3
+include_trailing_comma = true
+force_grid_wrap = 2
+
+[tool.ruff.format]
+quote-style = 'single'
